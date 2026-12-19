@@ -2,7 +2,7 @@
 
 A gym tracker I use on my phone. Recording each set in my notes app or a spreadsheet was slow and tedious, and the paid apps I tried never had the features I wanted, so I built my own with Claude.
 
-**Try it:** the website demo (link in the repo description) has made-up workouts. Anything you log stays in your own browser.
+**Try it:** https://iron-log.jaylstaddon.workers.dev/ has made-up workouts. Anything you log stays in your own browser.
 **AI coach:** the coach uses Claude, so it runs in the Claude version: https://claude.ai/artifact/5111uKktPggFwSPeJRhQpy (needs a free Claude account).
 
 ## Features
